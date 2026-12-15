@@ -4,19 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Research | Varo Interactive</title>
-    <meta name="description" content="Independent immersive interaction research by Spandan Wagh on controlled interaction latency, target-motion predictability, and competitive target acquisition.">
+    <title>Counterfactual Trigger Memory | Varo Interactive</title>
+    <meta name="description" content="Spandan Wagh studies how NPCs can revise trust after compressing memories in Counterfactual Trigger Memory (CTM).">
     <link rel="canonical" href="https://varointeractive.tech/research.html">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Research | Varo Interactive">
-    <meta property="og:description" content="Controlled interaction latency × target-motion predictability in immersive competitive target acquisition.">
+    <meta property="og:title" content="Counterfactual Trigger Memory | Varo Interactive">
+    <meta property="og:description" content="Spandan Wagh studies how NPCs can revise trust after compressing memories in Counterfactual Trigger Memory (CTM).">
     <meta property="og:url" content="https://varointeractive.tech/research.html">
     <meta property="og:image" content="https://varointeractive.tech/thumbnail_main.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Research | Varo Interactive">
-    <meta name="twitter:description" content="Controlled interaction latency × target-motion predictability in immersive competitive target acquisition.">
+    <meta name="twitter:title" content="Counterfactual Trigger Memory | Varo Interactive">
+    <meta name="twitter:description" content="Spandan Wagh studies how NPCs can revise trust after compressing memories in Counterfactual Trigger Memory (CTM).">
     <meta name="twitter:image" content="https://varointeractive.tech/thumbnail_main.png">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -43,78 +43,61 @@
 
             <div class="research-hero">
                 <div class="part2">
-                    <h1 class="maintext">LATENCY × TARGET-MOTION PREDICTABILITY</h1>
-
-                    <h2 class="maintext2">
-                        Controlled Interaction Latency and Competitive
-                        Target Acquisition in Immersive Environments
-                    </h2>
-
+                    <h1 class="maintext">COUNTERFACTUAL TRIGGER MEMORY</h1>
+                    <h2 class="maintext2">What should a game character remember?</h2>
                     <p class="research-byline">Independent research by Spandan Wagh</p>
-
                     <p class="research-question">
-                        How does controller-to-weapon latency interact with independently manipulated
-                        target-motion predictability during rapid immersive HMD target acquisition?
+                        A witness accuses the player, then takes it back. If an NPC remembers only that
+                        it distrusts the player, how can it tell which part of that judgment to revise?
                     </p>
-
+                    <p class="research-question">
+                        Counterfactual Trigger Memory (CTM) would test possible future events before
+                        combining memories. The study asks whether that check helps NPCs keep the
+                        details they need to make better decisions within a fixed memory budget.
+                    </p>
                     <div class="research-meta">
-                        <p><span>STATUS</span> Research foundation / experimental design</p>
-                        <p><span>DOMAIN</span> HCI · Immersive Systems</p>
-                        <p><span>MEASURES</span> Acquisition Time · First-Shot Accuracy · Corrective Aim</p>
+                        <p><span>STATUS</span> Phase 1 · Experimental design</p>
+                        <p><span>DOMAIN</span> Game AI · Social memory</p>
                     </div>
-
-                    <a href="https://github.com/spandan-wagh/future-ar-vr-esports" class="research-button" target="_blank" rel="noopener noreferrer">[Explore Research Repository]</a>
+                    <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/phase1-research-spec.md" class="research-button" target="_blank" rel="noopener noreferrer">Read the research blueprint →</a>
                 </div>
-
-                <div class="research-visual" aria-hidden="true">
-                    <div class="trajectory"></div>
-                    <div class="target target-1"></div>
-                    <div class="target target-2"></div>
-                    <div class="target target-3"></div>
-
-                    <div class="crosshair">
-                        <div class="crosshair-h"></div>
-                        <div class="crosshair-v"></div>
-                        <div class="crosshair-center"></div>
-                    </div>
-
-                    <div class="latency-label">SYSTEM DELAY Δt</div>
-                    <div class="visual-label">TARGET MOTION / AIM CORRECTION</div>
-                </div>
+                <aside class="research-visual" aria-label="Example memory test">
+                    <h2>Example memory test</h2>
+                    <ol>
+                        <li><strong>Original account</strong>A witness says the player stole a key.</li>
+                        <li><strong>Possible future event</strong>The witness admits they were mistaken.</li>
+                        <li><strong>Decision to test</strong>Should the NPC trust the player with another key?</li>
+                    </ol>
+                </aside>
             </div>
         </section>
 
         <section class="materials" aria-labelledby="materials-title">
             <p class="materials-label">RESEARCH MATERIALS</p>
-            <h2 id="materials-title">FOUNDATION DOCUMENTS</h2>
-
+            <h2 id="materials-title">INSIDE THE STUDY</h2>
             <div class="materials-grid">
-                <a href="Research/research-question.md" target="_blank">
+                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/scenario_matrix.md" target="_blank" rel="noopener noreferrer">
                     <span>01</span>
-                    <h3>Research Question</h3>
-                    <p>Primary question, constructs, outcomes, and operational scope.</p>
+                    <h3>Test scenarios</h3>
+                    <p>Which past events should lead to different decisions later?</p>
                 </a>
-
-                <a href="Research/literature-review.md" target="_blank">
+                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/baseline_registry.md" target="_blank" rel="noopener noreferrer">
                     <span>02</span>
-                    <h3>Literature Review</h3>
-                    <p>Verified synthesis of adjacent latency, aiming, and predictability research.</p>
+                    <h3>Memory systems</h3>
+                    <p>How would simpler systems track trust and remember events?</p>
                 </a>
-
-                <a href="Research/research-gap.md" target="_blank">
+                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/resource_accounting.md" target="_blank" rel="noopener noreferrer">
                     <span>03</span>
-                    <h3>Research Gap</h3>
-                    <p>Defensible contribution and boundaries against existing work.</p>
+                    <h3>Memory budget</h3>
+                    <p>How will the study compare storage and processing costs fairly?</p>
                 </a>
-
-                <a href="Research/references.md" target="_blank">
+                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/related_work_verification.md" target="_blank" rel="noopener noreferrer">
                     <span>04</span>
-                    <h3>References</h3>
-                    <p>Core primary sources supporting the research foundation.</p>
+                    <h3>Related work</h3>
+                    <p>How does the proposal compare with earlier research on AI memory?</p>
                 </a>
             </div>
-
-            <p class="materials-note">Experimental protocol and results will be added when those stages are complete.</p>
+            <p class="materials-note">CTM is a research hypothesis. Experiments have yet to establish whether it improves decisions.</p>
         </section>
     </main>
 </body>

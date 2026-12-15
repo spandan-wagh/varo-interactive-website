@@ -118,93 +118,40 @@ body{
 
 .research-visual{
     width: 38%;
-    height: 430px;
+    padding: clamp(18px, 3vw, 40px);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    font: 14px/1.55 "Lexend Deca", sans-serif;
+}
+
+.research-visual h2{
+    color: var(--text-secondary);
+    font: 12px monospace;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.research-visual ol{ list-style: none; margin-left: 5px; }
+.research-visual li{
     position: relative;
-    opacity: 0.8;
-    flex-shrink: 0;
+    padding: 0 0 24px 20px;
+    border-left: 1px solid #46515d;
+    color: #c0c6cf;
 }
-
-.trajectory{
-    position: absolute;
-    width: 320px;
-    height: 1px;
-    top: 180px;
-    left: 40px;
-    background: rgba(255,255,255,0.2);
-    transform: rotate(-18deg);
-    transform-origin: left center;
-}
-
-.target{
-    position: absolute;
-    width: 24px;
-    height: 24px;
-    border: 1px solid rgba(255,255,255,0.55);
-    border-radius: 50%;
-}
-
-.target::after{
+.research-visual li:first-child{ margin-top: 24px; }
+.research-visual li:last-child{ border-color: transparent; padding-bottom: 0; }
+.research-visual li::before{
     content: "";
     position: absolute;
-    width: 4px;
-    height: 4px;
-    background: white;
+    left: -5px;
+    top: 6px;
+    width: 9px;
+    height: 9px;
     border-radius: 50%;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    background: #98bfea;
 }
-
-.target-1{ top: 205px; left: 70px; opacity: 0.2; }
-.target-2{ top: 170px; left: 190px; opacity: 0.4; }
-.target-3{ top: 130px; left: 310px; opacity: 0.75; }
-
-.crosshair{
-    position: absolute;
-    width: 80px;
-    height: 80px;
-    top: 235px;
-    left: 260px;
-}
-
-.crosshair-h,
-.crosshair-v{
-    position: absolute;
-    background: rgba(255,255,255,0.65);
-}
-
-.crosshair-h{ width: 80px; height: 1px; top: 40px; }
-.crosshair-v{ width: 1px; height: 80px; left: 40px; }
-
-.crosshair-center{
-    position: absolute;
-    width: 7px;
-    height: 7px;
-    border: 1px solid white;
-    border-radius: 50%;
-    top: 36px;
-    left: 36px;
-}
-
-.latency-label{
-    position: absolute;
-    top: 335px;
-    left: 235px;
-    font-family: "Courier New", monospace;
-    font-size: 12px;
-    color: rgba(255,255,255,0.5);
-    letter-spacing: 1px;
-}
-
-.visual-label{
-    position: absolute;
-    top: 385px;
-    left: 40px;
-    font-family: "Courier New", monospace;
-    font-size: 11px;
-    color: rgba(255,255,255,0.35);
-    letter-spacing: 2px;
-}
+.research-visual strong{ display: block; color: var(--text); margin-bottom: 4px; }
 
 .materials{
     padding: 72px 50px 88px;
@@ -281,9 +228,8 @@ body{
 
 @media (max-width: 980px){
     .space{ padding: 54px 36px 44px; }
-    .research-hero{ min-height: auto; gap: 36px; }
+    .research-hero{ min-height: auto; gap: 24px; }
     .part2{ width: 58%; }
-    .research-visual{ width: 36%; transform: scale(0.86); transform-origin: center; }
     .maintext{ font-size: 38px; }
     .maintext2{ font-size: 21px; }
     .materials{ padding-inline: 36px; }
@@ -313,26 +259,7 @@ body{
 
     .research-meta span{ width: auto; }
 
-    .research-visual{
-        width: 360px;
-        max-width: 100%;
-        height: 330px;
-        align-self: center;
-        transform: none;
-        overflow: hidden;
-    }
-
-    .trajectory{ width: 235px; top: 128px; left: 20px; }
-    .target{ width: 20px; height: 20px; }
-    .target-1{ top: 150px; left: 36px; }
-    .target-2{ top: 124px; left: 125px; }
-    .target-3{ top: 96px; left: 216px; }
-    .crosshair{ width: 64px; height: 64px; top: 172px; left: 188px; }
-    .crosshair-h{ width: 64px; top: 32px; }
-    .crosshair-v{ height: 64px; left: 32px; }
-    .crosshair-center{ top: 28px; left: 28px; }
-    .latency-label{ top: 252px; left: 168px; }
-    .visual-label{ top: 294px; left: 20px; }
+    .research-visual{ width: 100%; margin-top: 20px; }
 
     .materials{ padding: 58px 22px 68px; }
     .materials > h2{ font-size: 35px; }
@@ -344,13 +271,5 @@ body{
     .maintext2{ font-size: 18px; }
     .research-meta{ font-size: 13px; }
     .research-meta p{ grid-template-columns: 78px 1fr; }
-    .research-visual{ height: 285px; }
-    .trajectory{ width: 205px; top: 112px; left: 10px; }
-    .target-1{ top: 134px; left: 20px; }
-    .target-2{ top: 110px; left: 97px; }
-    .target-3{ top: 85px; left: 176px; }
-    .crosshair{ top: 150px; left: 155px; }
-    .latency-label{ top: 228px; left: 142px; font-size: 10px; }
-    .visual-label{ top: 263px; left: 10px; font-size: 9px; }
     .materials{ padding-inline: 18px; }
 }
