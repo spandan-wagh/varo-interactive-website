@@ -1,7 +1,9 @@
-# Ada Looks Up
+# Zack Looks Up
 ## Procedural gaze and eyelid animation for a MetaHuman
 
-**Technical note · v0.1 · Unreal Engine 5.8.1**
+**Technical note · Zack edition · Unreal Engine 5.8.1**
+
+Zack uses an in-memory nose adjustment and brown hair. The controller measures targets from the midpoint of his eyes. The landmark offsets are specific to Orlando in 5.8.1.
 
 ### Design question
 
@@ -9,7 +11,7 @@ How can a silent character shift attention from a reading task to a nearby viewe
 
 ### Method
 
-The 5.3 second clip contains 318 frames at 60 fps. Ada’s face, lighting and camera are fixed. A list of target coordinates represents an implied line of text about 54 cm in front of the eyes and a viewer about 85 cm away. The face rig supplies the geometry. Each eye aims at the same target from a different origin, using an approximate 6.03 cm separation measured between Ada’s eye joints.
+The 5.3 second clip contains 318 frames at 60 fps. Zack’s face, lighting and camera are fixed. A list of target coordinates represents an implied line of text about 54 cm in front of the eyes and a viewer about 85 cm away. The face rig supplies the geometry. Each eye aims at the same target from a different origin, using an approximate 6.03 cm separation measured between Zack’s eye joints.
 
 The script interpolates between targets with a quintic easing function, calculates yaw and pitch separately for each eye, and converts angles into normalized MetaHuman look controls. Unreal’s facial post process supplies the associated lid movement. Small changes to the Relax controls follow the upward shift. Blink curves run separately, with 5 frames for closing, 1.1 frames at closure and 9.6 frames for reopening. The fractional values specify the continuous timing curve sampled at 60 Hz.
 
@@ -35,4 +37,4 @@ In a future headset version, move the viewer laterally while the character reads
 
 ### Provenance
 
-Epic Games provided the MetaHuman Ada preset and facial rig. OpenAI Codex assisted with implementation, rendering and documentation. This technical note describes an engineering prototype and has not undergone peer review.
+Epic Games provided the MetaHuman Orlando preset and facial rig. OpenAI Codex assisted with implementation, rendering and documentation. This technical note describes an engineering prototype and has not undergone peer review.

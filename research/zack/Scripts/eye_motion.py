@@ -1,4 +1,4 @@
-"""Ada, first eye study. Authored timings and normalized rig values, sampled at 60 fps."""
+"""Zack, neutral eye study. Authored timings and normalized rig values, sampled at 60 fps."""
 from math import atan2, degrees, hypot
 
 RATE = 60
@@ -12,13 +12,15 @@ TARGETS = [
     (20,  3, -2.0, 54.0, -14.7),
     (37,  3,  1.0, 54.0, -14.8),
     (59,  3,  5.6, 54.0, -14.8),
-    (78,  5,  0.8, 85.0,   1.4),
-    (93,  2, -1.3, 85.0,   1.2),
-    (98,  9, -1.1, 85.0,   1.05),
-    (120, 3,  2.3, 85.0,   1.4),
-    (137, 2,  1.7, 85.0,   1.25),
-    (157, 3,  0.0, 85.0,  -0.45),
-    (178, 2, -0.45,85.0,   0.7),
+    # Land near one eye, then refocus once near the center of the face.
+    (78,  5, -2.75, 85.0,  1.38),
+    (84, 10, -2.52, 85.0,  1.22),
+    (97,  3,  0.58, 85.0,  1.04),
+    (101, 9,  0.32, 85.0,  1.10),
+    # Smooth sub-degree changes on a shared target, with no frame noise.
+    (111,31,  0.10, 85.0,  0.86),
+    (143,28, -0.24, 85.0,  1.03),
+    (173,19,  0.00, 85.0,  1.10),
     (193, 5,  4.6, 54.0, -14.7),
     (219, 3,  6.8, 54.0, -14.8),
     (236, 4, -6.9, 54.0, -16.3),
@@ -29,7 +31,7 @@ TARGETS = [
 
 # Each tuple is (onset, close, hold, open) in frames. One blink across a line return.
 BLINKS = [(233, 5.0, 1.1, 9.6)]
-HALF_IPD = 3.015
+HALF_IPD = 3.0144
 
 def ease(t):
     t = min(1., max(0., t))
@@ -66,10 +68,11 @@ def sample(frame):
     for side, origin in [('L', HALF_IPD), ('R', -HALF_IPD)]:
         yaw = degrees(atan2(x-origin, y))
         pitch = degrees(atan2(z, hypot(x-origin,y)))
-        # Local calibration from Ada. The face solver couples the lids to vertical gaze.
-        # Small settling motion just after the upward shift and during the hold.
-        settle = 0.078 * (ease((frame-85)/12) - ease((frame-118)/6))
-        settle += 0.045 * (ease((frame-142)/12) - ease((frame-189)/5))
+        # Shared angular mapping with Zack-specific eye spacing. The face solver couples the lids to vertical gaze.
+        # A gentle release after the look up. Let RigLogic handle lid follow.
+        settle = .115 * ease((frame-85)/13)
+        settle -= .056 * ease((frame-101)/17)
+        settle -= .059 * ease((frame-180)/13)
         values = {'Relax': settle,
                   'LookLeft': yaw/42.3, 'LookRight': -yaw/42.3,
                   'LookUp': pitch/40., 'LookDown': -pitch/39.9,
@@ -84,4 +87,3 @@ def curves():
         for name, value in sample(i).items():
             result[name].append((i,value))
     return result
-

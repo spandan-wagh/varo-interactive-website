@@ -141,3 +141,5 @@ body{
     .counts dd { font-size:14px; }
     .interaction h2 { font-size:30px; }
 }
+
+.portrait{align-items:center}.portrait img{width:100%;max-width:400px;display:block;height:auto;border-radius:10px}.portrait figure{justify-self:center}

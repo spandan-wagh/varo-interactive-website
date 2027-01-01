@@ -5,19 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Recognition · NPC Memory and Gaze | Varo Interactive</title>
-    <meta name="description" content="Change a visitor’s history and see when Ada looks away. Compare three Unreal Engine renders and read Spandan Wagh’s technical paper on NPC memory and gaze.">
+    <meta name="description" content="Change a visitor’s history and see when Zack looks away. Compare three Unreal Engine renders and read Spandan Wagh’s technical paper on NPC memory and gaze.">
     <link rel="canonical" href="https://varointeractive.tech/research/recognition.html">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Recognition · NPC Memory and Gaze | Varo Interactive">
-    <meta property="og:description" content="Change a visitor’s history and see when Ada looks away. Compare three Unreal Engine renders and read Spandan Wagh’s technical paper on NPC memory and gaze.">
+    <meta property="og:description" content="Change a visitor’s history and see when Zack looks away. Compare three Unreal Engine renders and read Spandan Wagh’s technical paper on NPC memory and gaze.">
     <meta property="og:url" content="https://varointeractive.tech/research/recognition.html">
-    <meta property="og:image" content="https://varointeractive.tech/research/ada/media/glance.jpg">
+    <meta property="og:image" content="https://varointeractive.tech/research/zack/media/glance.jpg">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Recognition · NPC Memory and Gaze | Varo Interactive">
-    <meta name="twitter:description" content="Change a visitor’s history and see when Ada looks away. Compare three Unreal Engine renders and read Spandan Wagh’s technical paper on NPC memory and gaze.">
-    <meta name="twitter:image" content="https://varointeractive.tech/research/ada/media/glance.jpg">
+    <meta name="twitter:description" content="Change a visitor’s history and see when Zack looks away. Compare three Unreal Engine renders and read Spandan Wagh’s technical paper on NPC memory and gaze.">
+    <meta name="twitter:image" content="https://varointeractive.tech/research/zack/media/glance.jpg">
 
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../site.css">
@@ -44,13 +44,13 @@
                 <h1>Recognition</h1>
                 <p class="credit">Spandan Wagh &nbsp; / &nbsp; Unreal Engine 5.8.1 &nbsp; / &nbsp; Technical study</p>
             </div>
-            <p class="lead">Can a glance show that an NPC remembers you? Ada looks up from the same page each time. Her last encounter with you changes when she looks away.</p>
+            <p class="lead">Can a glance show that an NPC remembers you? Zack looks up from the same page each time. His last encounter with you changes when he looks away.</p>
         </div>
 
         <section class="experiment" aria-labelledby="experiment-heading">
             <div class="scene">
                 <video id="memory-take" controls muted playsinline preload="metadata" width="1344" height="616"
-                       src="recognition/first.mp4" poster="recognition/visitor.jpg" aria-label="Ada looks up and returns to her page">
+                       src="recognition/first.mp4" poster="recognition/visitor.jpg" aria-label="Zack looks up and returns to his page">
                     <a href="recognition/first.mp4">Watch the first meeting</a>
                 </video>
                 <div class="scene-info"><span class="label">Silent &nbsp; / &nbsp; 5.3 s</span><span id="readout" aria-live="polite">Visitor A · First meeting · 1.20 s</span></div>
@@ -58,22 +58,22 @@
             <div class="interaction">
                 <p class="label">Study 02 &nbsp; / &nbsp; NPC memory</p>
                 <h2 id="experiment-heading">Three histories</h2>
-                <p>Choose what happened last time. Watch when Ada looks back down.</p>
+                <p>Choose what happened last time. Watch when Zack looks back down.</p>
                 <div id="choices" hidden>
                     <label for="visitor">Current visitor</label>
                     <select id="visitor"><option value="a">Visitor A</option><option value="b">Visitor B</option></select>
                     <div class="histories" role="group" aria-label="Previous interaction">
                         <button type="button" data-history="first" aria-pressed="true">First meeting <span>1.20 s</span></button>
-                        <button type="button" data-history="helped" aria-pressed="false">Helped Ada <span>1.80 s</span></button>
-                        <button type="button" data-history="hindered" aria-pressed="false">Hindered Ada <span>0.60 s</span></button>
+                        <button type="button" data-history="helped" aria-pressed="false">Helped Zack <span>1.80 s</span></button>
+                        <button type="button" data-history="hindered" aria-pressed="false">Hindered Zack <span>0.60 s</span></button>
                     </div>
                     <p class="hint">Switch visitors to recall their last event. First meeting clears the selected visitor’s record.</p>
                 </div>
-                <noscript><p><a href="recognition/helped.mp4">Helped Ada</a> · <a href="recognition/hindered.mp4">Hindered Ada</a></p></noscript>
+                <noscript><p><a href="recognition/helped.mp4">Helped Zack</a> · <a href="recognition/hindered.mp4">Hindered Zack</a></p></noscript>
             </div>
         </section>
         <div class="links primary-links">
-            <a href="recognition/paper.pdf">Read the paper <span>PDF · 3 pages</span></a>
+            <a href="recognition/paper.pdf">Read the paper <span>PDF · 4 pages</span></a>
             <a href="recognition/comparison.mp4">Watch all three together ↗</a>
             <a href="#results">See measurements ↓</a>
         </div>
@@ -82,7 +82,7 @@
             <div>
                 <p class="label">Engineering results</p>
                 <h2 id="results-title">One change in timing</h2>
-                <p>Ada looks up at the same moment in each take. After a visitor hindered her, she returned to the page 1.20 seconds earlier than after a visitor helped her. She followed the same path back to the text.</p>
+                <p>Zack looks up at the same moment in each take. After a visitor hindered him, he returned to the page 1.20 seconds earlier than after a visitor helped him. He followed the same path back to the text.</p>
                 <p>At 60 frames per second, both eye regions first changed one frame after the return key. They settled five frames after the key. That delay comes from the shape of the animation.</p>
             </div>
             <div>
@@ -98,29 +98,44 @@
         </section>
         <div class="links">
             <a href="recognition/evaluation.html">Inspect matched frames and methods ↗</a>
+            <a href="recognition/reading.html">Read the research notes ↗</a>
+            <a href="recognition/lid-summary.csv" download>Eyelid measurements · CSV ↓</a>
             <a href="recognition/timing.csv" download>Timing data · CSV ↓</a>
             <a href="recognition/evidence.zip" download>Code, tests and results · ZIP ↓</a>
         </div>
+        <section class="pair portrait" aria-labelledby="model-title">
+            <figure>
+                <img src="recognition/zack.jpg" alt="Zack with green eyes, swept-back brown hair and stubble" width="1200" height="1280" loading="lazy">
+                <figcaption class="label">Zack &nbsp; / &nbsp; Unreal Engine portrait</figcaption>
+            </figure>
+            <div>
+                <p class="label">Character and eye rig</p>
+                <h2 id="model-title">Meet Zack</h2>
+                <p>Zack started with the Orlando MetaHuman preset. His sculpt has a narrower nose and a slightly shorter tip. His hair is brown. His eye joints sit 6.03 cm apart, so each eye turns through a slightly different angle to reach the same target.</p>
+                <p>When Zack looks back down, his upper lids follow. In the first meeting, the left upper lid joint dropped 4.19 mm and the right dropped 4.22 mm. The blink happens later, as he starts another line.</p>
+                <p class="hint">These measurements describe the virtual rig. The wider portrait shows the character outside the close-up used for every comparison.</p>
+            </div>
+        </section>
         <section class="pair question">
             <div>
                 <p class="label">Interpretation</p>
-                <h2>Did she remember you?</h2>
-                <p>The stored event reliably changes how long Ada looks toward a visitor. A long look could suggest warmth or suspicion. We still need to find out whether viewers can tell which visitor helped her.</p>
+                <h2>Did he remember you?</h2>
+                <p>The stored event reliably changes how long Zack looks toward a visitor. A long look could suggest warmth or suspicion. We still need to find out whether viewers can tell which visitor helped him.</p>
             </div>
             <div>
                 <p class="label">Future work &nbsp; / &nbsp; AR and VR</p>
                 <h2>What if you step sideways?</h2>
-                <p>Keep the history fixed. Compare a glance at a fixed point with one aimed at the visitor’s headset position as Ada looks up. First measure where the eyes land. Then ask whether the visitor feels noticed and whether Ada seems believable.</p>
+                <p>Keep the history fixed. Compare a glance at a fixed point with one aimed at the visitor’s headset position as Zack looks up. First measure where the eyes land. Then ask whether the visitor feels noticed and whether Zack seems believable.</p>
             </div>
         </section>
 
 
         <figure class="take" id="original">
-            <p class="label">Study 01 &nbsp; / &nbsp; Original eye animation</p>
-            <figcaption><h2>Ada looks up</h2><span class="label">5.3 s &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; Silent</span></figcaption>
+            <p class="label">Study 01 &nbsp; / &nbsp; Neutral eye animation</p>
+            <figcaption><h2>Zack looks up</h2><span class="label">5.3 s &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; Silent</span></figcaption>
             <video id="take" controls muted playsinline loop preload="metadata" width="1344" height="616"
-                   poster="ada/media/glance.jpg" src="ada/media/gaze.mp4" aria-label="Ada reads, looks up and returns to the line">
-                <a href="ada/media/gaze.mp4">Download the full take</a>
+                   poster="zack/media/glance.jpg" src="zack/media/gaze.mp4" aria-label="Zack reads, looks up and returns to the line">
+                <a href="zack/media/gaze.mp4">Download the full take</a>
             </video>
             <div id="moments" hidden>
                 <button type="button" data-frame="0"><span>00.00</span> Reading</button>
@@ -134,13 +149,13 @@
             <div>
                 <p class="label">Eyelids &nbsp; / &nbsp; Frames 233–249</p>
                 <h2>Watch the upper lid</h2>
-                <p>When Ada looks back down, her upper lids follow the irises. The blink comes later, as she moves to the start of another line.</p>
-                <p>The closing motion takes about 83 milliseconds. Reopening takes about 160. Those timings are animation choices, guided by <a href="https://pubmed.ncbi.nlm.nih.gov/1748560/">research on upper lid movement</a>.</p>
+                <p>When Zack looks back down, his upper lids follow the irises. The blink comes later, as he moves to the start of another line.</p>
+                <p>The scripted closing motion takes about 83 milliseconds. Reopening takes about 160. Those timings are animation choices, guided by <a href="https://pubmed.ncbi.nlm.nih.gov/1748560/">research on upper lid movement</a>.</p>
             </div>
             <figure>
                 <video controls muted playsinline loop preload="none" width="1344" height="616"
-                       poster="ada/media/closed.jpg" src="ada/media/blink.mp4" aria-label="A blink at quarter speed">
-                    <a href="ada/media/blink.mp4">Download the slowed blink</a>
+                       poster="zack/media/closed.jpg" src="zack/media/blink.mp4" aria-label="A blink at quarter speed">
+                    <a href="zack/media/blink.mp4">Download the slowed blink</a>
                 </video>
                 <figcaption class="label">Blink detail &nbsp; / &nbsp; ¼ speed</figcaption>
             </figure>
@@ -156,21 +171,21 @@
             <div>
                 <p class="label">From Study 01 to Study 02</p>
                 <h2>Keeping the blink fixed</h2>
-                <p>The original take includes several small adjustments while Ada faces the viewer. Cutting it short would also remove some of those adjustments.</p>
+                <p>The neutral take includes several small adjustments while Zack faces the viewer. Cutting it short would also remove some of those adjustments.</p>
                 <p>The three new takes share a shorter settling movement. The return to the page slides earlier or later while the blink stays on the same frame. A long hold may still look stiff.</p>
             </div>
         </section>
 
         <section class="resources">
-            <h2>Original eye study materials</h2>
+            <h2>Neutral eye study materials</h2>
             <div class="links">
-                <a href="https://github.com/spandan-wagh/varo-interactive-website/blob/main/research/ada/Technical-note.md">Read the technical note ↗</a>
-                <a href="https://github.com/spandan-wagh/varo-interactive-website/tree/main/research/ada">Unreal scripts and setup ↗</a>
+                <a href="https://github.com/spandan-wagh/varo-interactive-website/blob/main/research/zack/Technical-note.md">Read the technical note ↗</a>
+                <a href="https://github.com/spandan-wagh/varo-interactive-website/tree/main/research/zack">Unreal scripts and setup ↗</a>
                 <a href="https://pubmed.ncbi.nlm.nih.gov/36763349/">Blinking during reading ↗</a>
-                <a href="ada/media/gaze.mp4" download>Full take ↓</a>
-                <a href="ada/media/blink.mp4" download>Slow blink ↓</a>
+                <a href="zack/media/gaze.mp4" download>Full take ↓</a>
+                <a href="zack/media/blink.mp4" download>Slow blink ↓</a>
             </div>
-            <p class="credit">Epic Games’ MetaHuman Ada preset and facial rig. OpenAI Codex assisted with implementation, rendering and documentation.</p>
+            <p class="credit">Zack was sculpted from Epic Games’ MetaHuman Orlando preset. OpenAI Codex assisted with implementation, rendering and documentation.</p>
         </section>
     </main>
     <script src="recognition/memory.js"></script>

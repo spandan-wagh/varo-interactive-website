@@ -1,4 +1,4 @@
 take,dwell_frames,key,log_onset,log_end,logged_poses,capture_lookup_ok,viewer_dwell_ok,pts_ok,screen_left_onset,screen_left_end,screen_left_hold_max_pct,screen_right_onset,screen_right_end,screen_right_hold_max_pct,matches_schedule,sha256
-First,72,155,156,160,81,True,True,True,156,160,0.827,156,160,0.958,True,69cb91ac66642ca50f7eb84ff1d3b218f7dfb85a0a9de11ecf6b1bd6e761bb55
-Ally,108,191,192,196,81,True,True,True,192,196,0.813,192,196,0.989,True,224e81fdfc69bf79004b1714f614a037fd480ec74515640cc824648f9ca8b8e4
-Adversary,36,119,120,124,81,True,True,True,120,124,0.705,120,124,0.855,True,137733187d8c1aa69684eaa924d5bedf1544dc9df03c7f2e3427bdce309f73d7
+First,72,155,156,160,81,True,True,True,156,160,0.935,156,160,0.904,True,73a46f774c2630bf95f42f5026fd515460d41376a12d35991117c8c4c7ccd8f6
+Ally,108,191,192,196,81,True,True,True,192,196,0.84,192,196,0.78,True,76ef449cc63b25a5c669bfda36dc688dae046c4fa4d280e881f81dd527d0a9c7
+Adversary,36,119,120,124,81,True,True,True,120,124,0.319,120,124,0.221,True,037959d51a5b8106181d697371d7e5335d8ad969ab7ac9171ae6217c338d5259

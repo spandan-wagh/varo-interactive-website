@@ -31,10 +31,9 @@ def create_seq(name,frames,fps,curves):
     return a
 
 tools = u.AssetToolsHelpers.get_asset_tools()
-path, name = tools.create_unique_asset_name('/Game/Eyes/AS_Ada_EyeStudy', '_Edit')
+path, name = tools.create_unique_asset_name('/Game/Eyes/AS_Zack_EyeStudy', '_Edit')
 clip = create_seq(name, motion['FRAMES'], motion['RATE'], motion['curves']())
 if not u.EditorAssetLibrary.save_loaded_asset(clip,False):
     raise RuntimeError("Could not save " + name)
 u.EditorAssetLibrary.sync_browser_to_objects([clip.get_path_name()])
 u.log("Selected " + clip.get_path_name() + ". Run Preview.py to see the edit.")
-
