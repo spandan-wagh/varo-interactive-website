@@ -21,9 +21,10 @@
 
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../site.css">
+    <link rel="stylesheet" href="../research.css">
     <link rel="stylesheet" href="recognition.css">
 </head>
-<body>
+<body class="research-edition article-page" id="top">
     <header class="site-header">
         <div class="site-header-inner">
             <a class="site-brand" href="../index.html">VARO INTERACTIVE</a>
@@ -37,72 +38,91 @@
         </div>
     </header>
 
-    <main class="study">
-        <div class="intro">
-            <div>
-                <a class="label" href="../research.html">← All research</a>
-                <h1>Recognition</h1>
-                <p class="credit">Spandan Wagh &nbsp; / &nbsp; Unreal Engine 5.8.1 &nbsp; / &nbsp; Technical study</p>
-            </div>
-            <p class="lead">Can a glance show that an NPC remembers you? Zack looks up from the same page each time. His last encounter with you changes when he looks away.</p>
-        </div>
+    <main class="journal article">
+        <a class="back" href="../research.html">← &nbsp; All research</a>
+        <header class="headline">
+            <div><h1>Recognition</h1><p class="byline">Spandan Wagh &nbsp; / &nbsp; Unreal Engine 5.8.1</p></div>
+            <p>Can a glance show that an NPC remembers you?</p>
+        </header>
 
         <section class="experiment" aria-labelledby="experiment-heading">
             <div class="scene">
-                <video id="memory-take" controls muted playsinline preload="metadata" width="1344" height="616"
+                <video id="memory-take" controls muted playsinline preload="none" width="1344" height="616"
                        src="recognition/first.mp4" poster="recognition/visitor.jpg" aria-label="Zack looks up and returns to his page">
                     <a href="recognition/first.mp4">Watch the first meeting</a>
                 </video>
-                <div class="scene-info"><span class="label">Silent &nbsp; / &nbsp; 5.3 s</span><span id="readout" aria-live="polite">Visitor A · First meeting · 1.20 s</span></div>
+                <div class="caption">
+                    <span id="readout" aria-live="polite">Visitor A · First meeting · 1.20 s</span>
+                    <span>5.3 s &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; Silent</span>
+                </div>
             </div>
-            <div class="interaction">
-                <p class="label">Study 02 &nbsp; / &nbsp; NPC memory</p>
+            <div class="controls">
+                <p class="rubric">Study 02 · NPC memory</p>
                 <h2 id="experiment-heading">Three histories</h2>
-                <p>Choose what happened last time. Watch when Zack looks back down.</p>
+                <p>Choose what Zack remembers.</p>
                 <div id="choices" hidden>
-                    <label for="visitor">Current visitor</label>
-                    <select id="visitor"><option value="a">Visitor A</option><option value="b">Visitor B</option></select>
-                    <div class="histories" role="group" aria-label="Previous interaction">
+                    <div class="switch">
+                        <label for="visitor">Current visitor</label>
+                        <select id="visitor"><option value="a">Visitor A</option><option value="b">Visitor B</option></select>
+                    </div>
+                    <div class="histories" role="group" aria-label="Previous interaction and time looking toward the visitor">
                         <button type="button" data-history="first" aria-pressed="true">First meeting <span>1.20 s</span></button>
                         <button type="button" data-history="helped" aria-pressed="false">Helped Zack <span>1.80 s</span></button>
                         <button type="button" data-history="hindered" aria-pressed="false">Hindered Zack <span>0.60 s</span></button>
                     </div>
-                    <p class="hint">Switch visitors to recall their last event. First meeting clears the selected visitor’s record.</p>
+                    <p class="aside">Times show how long Zack looks toward you. First meeting clears only the selected visitor’s history.</p>
                 </div>
                 <noscript><p><a href="recognition/helped.mp4">Helped Zack</a> · <a href="recognition/hindered.mp4">Hindered Zack</a></p></noscript>
             </div>
         </section>
-        <div class="links primary-links">
-            <a href="recognition/paper.pdf">Read the paper <span>PDF · 4 pages</span></a>
+        <div class="actions">
+            <a href="recognition/paper.pdf">Read the paper <small>PDF · 4 pages</small> ↗</a>
             <a href="recognition/comparison.mp4">Watch all three together ↗</a>
             <a href="#results">See measurements ↓</a>
         </div>
-        <p class="credit">This page switches between prerecorded Unreal takes. Visitor records last until you reload the page. The Unreal prototype saves each visitor’s latest event to a file.</p>
-        <section class="pair" id="results" aria-labelledby="results-title">
-            <div>
-                <p class="label">Engineering results</p>
-                <h2 id="results-title">One change in timing</h2>
-                <p>Zack looks up at the same moment in each take. After a visitor hindered him, he returned to the page 1.20 seconds earlier than after a visitor helped him. He followed the same path back to the text.</p>
-                <p>At 60 frames per second, both eye regions first changed one frame after the return key. They settled five frames after the key. That delay comes from the shape of the animation.</p>
+        <p class="aside disclosure">The browser plays prerecorded Unreal takes and clears both histories on reload. The Unreal prototype saves the latest event for each visitor to a file.</p>
+
+        <section class="chapter" id="results" aria-labelledby="results-title">
+            <div class="spread">
+                <div><p class="rubric">Engineering results</p><h2 id="results-title">One change<br> in timing</h2></div>
+                <div>
+                    <p class="standfirst">Zack returns to the page <em>1.20 seconds earlier</em> after a visitor hinders him than after a visitor helps him.</p>
+                    <p>He looks up at the same moment in every take and follows the same path back to the text. Both eye regions first change one frame after the return key and settle five frames after it. The animation’s easing accounts for that delay.</p>
+                </div>
             </div>
-            <div>
-                <p class="label">Synthetic checks &nbsp; / &nbsp; Two visitor IDs</p>
+            <figure class="timing">
+                <figcaption><em>Fig. 1</em> Time directed toward the visitor</figcaption>
+                <table>
+                    <thead><tr><th>Encounter</th><th>Dwell</th><th>Return key</th><th>First change</th><th>Settled</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">First meeting</th><td>1.20 s</td><td>155</td><td>156</td><td>160</td></tr>
+                        <tr><th scope="row">Helped Zack</th><td>1.80 s</td><td>191</td><td>192</td><td>196</td></tr>
+                        <tr><th scope="row">Hindered Zack</th><td>0.60 s</td><td>119</td><td>120</td><td>124</td></tr>
+                    </tbody>
+                </table>
+                <p class="aside">Dwell runs from arrival at frame 83 to the return key. Frames start at zero and run at 60 fps. The first change uses a 2% threshold in each eye region.</p>
+            </figure>
+            <div class="spread audit">
+                <div>
+                    <h3>Two visitors, separate memories</h3>
+                    <p class="aside">Synthetic tests only. The 648 checks of the other visitor are part of the 1,296 lookups. No participants took part.</p>
+                </div>
                 <dl class="counts">
                     <div><dt>Correct history lookups</dt><dd>1,296 / 1,296</dd></div>
                     <div><dt>Other visitor unchanged</dt><dd>648 / 648</dd></div>
                     <div><dt>Resets matched the first meeting</dt><dd>60 / 60</dd></div>
                     <div><dt>Builds matched their reference</dt><dd>30 / 30</dd></div>
                 </dl>
-                <p class="hint">The 648 checks of the other visitor are included in the 1,296 lookups. No participants took part.</p>
+            </div>
+            <div class="actions evidence">
+                <a href="recognition/evaluation.html">Matched frames and methods ↗</a>
+                <a href="recognition/reading.html">Research notes ↗</a>
+                <a href="recognition/lid-summary.csv" download>Eyelids · CSV ↓</a>
+                <a href="recognition/timing.csv" download>Timing · CSV ↓</a>
+                <a href="recognition/evidence.zip" download>Code, tests and results · ZIP ↓</a>
             </div>
         </section>
-        <div class="links">
-            <a href="recognition/evaluation.html">Inspect matched frames and methods ↗</a>
-            <a href="recognition/reading.html">Read the research notes ↗</a>
-            <a href="recognition/lid-summary.csv" download>Eyelid measurements · CSV ↓</a>
-            <a href="recognition/timing.csv" download>Timing data · CSV ↓</a>
-            <a href="recognition/evidence.zip" download>Code, tests and results · ZIP ↓</a>
-        </div>
+
         <section class="pair portrait" aria-labelledby="model-title">
             <figure>
                 <img src="recognition/zack.jpg" alt="Zack with green eyes, swept-back brown hair and stubble" width="1200" height="1280" loading="lazy">
@@ -128,12 +148,11 @@
                 <p>Keep the history fixed. Compare a glance at a fixed point with one aimed at the visitor’s headset position as Zack looks up. First measure where the eyes land. Then ask whether the visitor feels noticed and whether Zack seems believable.</p>
             </div>
         </section>
-
-
-        <figure class="take" id="original">
+        <section class="chapter neutral" aria-labelledby="neutral-title">
+            <figure class="take" id="original">
             <p class="label">Study 01 &nbsp; / &nbsp; Neutral eye animation</p>
-            <figcaption><h2>Zack looks up</h2><span class="label">5.3 s &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; Silent</span></figcaption>
-            <video id="take" controls muted playsinline loop preload="metadata" width="1344" height="616"
+            <figcaption><h2 id="neutral-title">Zack looks up</h2><span class="label">5.3 s &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; Silent</span></figcaption>
+            <video id="take" controls muted playsinline loop preload="none" width="1344" height="616"
                    poster="zack/media/glance.jpg" src="zack/media/gaze.mp4" aria-label="Zack reads, looks up and returns to the line">
                 <a href="zack/media/gaze.mp4">Download the full take</a>
             </video>
@@ -187,9 +206,38 @@
             </div>
             <p class="credit">Zack was sculpted from Epic Games’ MetaHuman Orlando preset. OpenAI Codex assisted with implementation, rendering and documentation.</p>
         </section>
+        </section>
+        <footer class="colophon"><a href="../research.html#memory">Next study &nbsp; / &nbsp; Counterfactual Trigger Memory →</a><a href="#top">Back to top ↑</a></footer>
     </main>
     <script src="recognition/memory.js"></script>
     <script>
+        // Keep the still unobstructed until the viewer chooses a take.
+        document.querySelectorAll('.article video').forEach(video => {
+            const screen = document.createElement('div');
+            screen.className = 'screen';
+            const play = document.createElement('button');
+            play.type = 'button';
+            play.className = 'starter';
+            const label = document.createElement('span');
+            label.textContent = video.id === 'memory-take' ? 'Play encounter' :
+                video.id === 'take' ? 'Play neutral take' : 'Play at ¼ speed';
+            play.append(label);
+            video.before(screen);
+            screen.append(video, play);
+            video.controls = false;
+
+            function revealControls() {
+                const returnFocus = document.activeElement === play;
+                video.controls = true;
+                play.remove();
+                if (returnFocus) video.focus({ preventScroll: true });
+            }
+            video.addEventListener('play', revealControls, { once: true });
+            video.addEventListener('error', revealControls, { once: true });
+            play.addEventListener('click', () => video.play().catch(revealControls));
+        });
+
+
         const take = document.getElementById('take');
         const moments = document.getElementById('moments');
         const buttons = Array.from(moments.querySelectorAll('button'));

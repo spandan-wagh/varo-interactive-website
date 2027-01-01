@@ -23,7 +23,7 @@
     <link rel="stylesheet" href="site.css">
     <link rel="stylesheet" href="research.css">
 </head>
-<body>
+<body class="research-edition index-page" id="top">
     <header class="site-header">
         <div class="site-header-inner">
             <a class="site-brand" href="index.html">VARO INTERACTIVE</a>
@@ -37,87 +37,122 @@
         </div>
     </header>
 
-    <main class="research-page">
-        <header class="research-index">
-            <h1 class="sect">RESEARCH</h1>
+    <main class="journal catalogue">
+        <header class="mast">
+            <h1>Research</h1>
             <nav aria-label="Research studies">
-                <a href="research/recognition.html">Recognition ↗</a>
-                <a href="#memory">Counterfactual Trigger Memory ↓</a>
+                <a href="research/recognition.html"><i>01</i> Recognition <span aria-hidden="true">↗</span></a>
+                <a href="#memory"><i>02</i> Counterfactual Trigger Memory <span aria-hidden="true">↓</span></a>
             </nav>
         </header>
-        <section class="space attention" aria-labelledby="attention-title">
-            <div>
-                <p class="materials-label">VIRTUAL HUMANS · ENGINEERING STUDY</p>
-                <h2 class="maintext" id="attention-title">RECOGNITION</h2>
-                <h3 class="maintext2">Can a glance show that an NPC remembers you?</h3>
-                <p class="research-question">Zack returns to his page 1.20 seconds earlier after a visitor hinders him than after a visitor helps him. Change the stored event, compare three Unreal Engine takes and explore the next question for AR and VR.</p>
-                <a class="research-button" href="research/recognition.html">Explore the demo and paper →</a>
-            </div>
-            <a class="study-still" href="research/recognition.html" aria-label="Compare three encounters with Zack">
-                <img src="research/zack/media/glance.jpg" width="1344" height="616" alt="Zack looking up">
-                <span>▶ &nbsp; THREE HISTORIES &nbsp; / &nbsp; 5.3 S EACH</span>
-            </a>
-        </section>
-        <section class="space" id="memory" aria-labelledby="memory-title">
-            <p class="materials-label">GAME AI · EXPERIMENTAL DESIGN</p>
-            <div class="research-hero">
-                <div class="part2">
-                    <h2 class="maintext" id="memory-title">COUNTERFACTUAL TRIGGER MEMORY</h2>
-                    <h3 class="maintext2">What should a game character remember?</h3>
-                    <p class="research-byline">Independent research by Spandan Wagh</p>
-                    <p class="research-question">
-                        A witness accuses the player, then takes it back. If an NPC remembers only that
-                        it distrusts the player, how can it tell which part of that judgment to revise?
-                    </p>
-                    <p class="research-question">
-                        Counterfactual Trigger Memory (CTM) would test possible future events before
-                        combining memories. The study asks whether that check helps NPCs keep the
-                        details they need to make better decisions within a fixed memory budget.
-                    </p>
-                    <div class="research-meta">
-                        <p><span>STATUS</span> Phase 1 · Experimental design</p>
-                        <p><span>DOMAIN</span> Game AI · Social memory</p>
-                    </div>
-                    <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/phase1-research-spec.md" class="research-button" target="_blank" rel="noopener noreferrer">Read the research blueprint →</a>
+
+        <section aria-labelledby="attention-title">
+            <figure class="opening">
+                <a href="research/recognition.html" aria-label="Compare three encounters with Zack">
+                    <img src="research/zack/media/glance.jpg" width="1344" height="616" alt="Zack’s eyes looking up from the page" fetchpriority="high">
+                </a>
+                <figcaption><span><em>Fig. 1</em> Zack looking up</span><span>Unreal Engine 5.8.1 &nbsp; / &nbsp; 5.3 s per take</span></figcaption>
+            </figure>
+            <div class="spread">
+                <div>
+                    <p class="rubric"><i>01</i> Virtual humans · Engineering study</p>
+                    <h2 id="attention-title">Recognition</h2>
                 </div>
-                <aside class="research-visual" aria-label="Example memory test">
-                    <h2>Example memory test</h2>
-                    <ol>
-                        <li><strong>Original account</strong>A witness says the player stole a key.</li>
-                        <li><strong>Possible future event</strong>The witness admits they were mistaken.</li>
-                        <li><strong>Decision to test</strong>Should the NPC trust the player with another key?</li>
-                    </ol>
-                </aside>
+                <div class="summary">
+                    <h3>Can a glance show that an NPC remembers you?</h3>
+                    <p>Zack looks up from the same page in three silent scenes. He looks back down 1.20 seconds earlier after a visitor hinders him than after a visitor helps him.</p>
+                    <a class="ink" href="research/recognition.html">Compare the encounters <span>→</span></a>
+                    <a class="quiet" href="research/recognition/paper.pdf">Read the paper <span>↗</span></a>
+                </div>
             </div>
         </section>
 
-        <section class="materials" aria-labelledby="materials-title">
-            <p class="materials-label">RESEARCH MATERIALS</p>
-            <h2 id="materials-title">INSIDE THE STUDY</h2>
-            <div class="materials-grid">
-                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/scenario_matrix.md" target="_blank" rel="noopener noreferrer">
-                    <span>01</span>
-                    <h3>Test scenarios</h3>
-                    <p>Which past events should lead to different decisions later?</p>
-                </a>
-                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/baseline_registry.md" target="_blank" rel="noopener noreferrer">
-                    <span>02</span>
-                    <h3>Memory systems</h3>
-                    <p>How would simpler systems track trust and remember events?</p>
-                </a>
-                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/resource_accounting.md" target="_blank" rel="noopener noreferrer">
-                    <span>03</span>
-                    <h3>Memory budget</h3>
-                    <p>How will the study compare storage and processing costs fairly?</p>
-                </a>
-                <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/related_work_verification.md" target="_blank" rel="noopener noreferrer">
-                    <span>04</span>
-                    <h3>Related work</h3>
-                    <p>How does the proposal compare with earlier research on AI memory?</p>
-                </a>
+        <section id="memory" aria-labelledby="memory-title">
+            <div class="spread">
+                <div>
+                    <p class="rubric"><i>02</i> Game AI · Phase 1 · Experimental design</p>
+                    <h2 id="memory-title">Counterfactual<br>Trigger Memory</h2>
+                </div>
+                <div class="summary">
+                    <h3>What should a game character remember?</h3>
+                    <p>A witness accuses a player of stealing a key, then takes it back. If a character remembers only that it distrusts the player, how can it tell which part of that judgment to revise?</p>
+                    <a class="ink" href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/phase1-research-spec.md" target="_blank" rel="noopener noreferrer">Read the research blueprint <span>↗</span></a>
+                </div>
             </div>
-            <p class="materials-note">CTM is a research hypothesis. Experiments have yet to establish whether it improves decisions.</p>
+            <figure class="mechanism" aria-labelledby="diagram-caption">
+                <div class="pathway">
+                    <div class="source">
+                        <svg class="key" viewBox="0 0 200 130" role="img" aria-labelledby="key-title">
+                            <title id="key-title">A brass key, the object in the witness’s account</title>
+                            <defs>
+                                <pattern id="etch" width="3.5" height="3.5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                                    <path d="M0 0V4" stroke="currentColor" stroke-width="1.3"/>
+                                </pattern>
+                            </defs>
+                            <g transform="translate(101 63) rotate(-27) translate(-100 -64)" fill="none" stroke="currentColor" stroke-linejoin="round">
+                                <path fill="url(#etch)" fill-rule="evenodd" d="M73 58Q73 39 56 38C50 27 29 27 24 40C5 45 6 80 24 87C29 100 50 100 56 89Q73 88 73 70L65 70C61 90 48 77 44 87C39 90 32 86 30 80C16 77 15 51 30 47C32 39 40 37 46 42C50 49 62 39 65 58Z"/>
+                                <path d="M69 54Q68 41 54 41C47 30 33 31 26 43C9 48 10 78 26 84C32 96 48 96 54 86Q68 85 69 73"/>
+                                <circle cx="31" cy="64" r="8"/><circle cx="31" cy="64" r="5"/>
+                                <path d="M38 60C40 47 51 42 54 52C57 61 46 58 48 52M38 68C40 81 51 86 54 76C57 67 46 70 48 76M39 64L49 61L59 64L49 67Z"/>
+                                <path d="M59 60H186Q190 64 186 69H59Z" fill="url(#etch)"/>
+                                <path d="M88 62H186M88 66H186M149 69V93H158V86H164V91H172V84H177V92H184V69Z" fill="url(#etch)"/>
+                                <path d="M152 77H158M164 69V77H172V69M178 79H184"/>
+                                <g fill="#101317">
+                                    <rect x="63" y="55" width="5" height="18"/><rect x="71" y="53" width="6" height="22" rx="2"/>
+                                    <path d="M77 56L86 59V70L77 73Z"/><rect x="86" y="58" width="3" height="13"/>
+                                    <rect x="138" y="57" width="4" height="14"/><rect x="144" y="56" width="3" height="16"/>
+                                </g>
+                            </g>
+                        </svg>
+                        <p>A witness reports a theft</p>
+                    </div>
+                    <svg class="split" viewBox="0 0 120 200" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0 100 C75 100 45 10 114 10 M0 100 C75 100 45 190 114 190"/>
+                        <path d="m107 5 8 5-8 5m0 170 8 5-8 5"/>
+                    </svg>
+                    <svg class="mobile-branch" viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M150 1 C150 23 71 7 71 39 M150 1 C150 23 229 7 229 39"/>
+                        <path d="m66 33 5 7 5-7m148 0 5 7 5-7"/>
+                    </svg>
+                    <div class="routes">
+                        <div><span>Source retained</span><p>“The witness said the player stole the key.”</p></div>
+                        <div><span>Shorter memory</span><p>“I distrust the player.”</p></div>
+                    </div>
+                    <svg class="compare" viewBox="0 0 250 200" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M1 10H249M1 190H249" stroke-dasharray="5 5"/>
+                        <path d="M243 5l6 5-6 5m0 170 6 5-6 5M125 20V66m0 68v46"/>
+                        <circle cx="125" cy="10" r="4"/><circle cx="125" cy="190" r="4"/>
+                    </svg>
+                    <svg class="mobile-branch" viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M71 1 C71 25 150 8 150 39 M229 1 C229 25 150 8 150 39"/>
+                        <path d="m145 33 5 7 5-7"/>
+                    </svg>
+                    <p class="probe"><span>Test both accounts</span>What if the witness retracts the claim?</p>
+                    <div class="decision">
+                        <span>Compare decisions</span>
+                        <p>Should the NPC entrust the player with another key?</p>
+                    </div>
+                </div>
+                <figcaption id="diagram-caption"><span><em>Fig. 2</em> A proposed memory test</span><span>Illustrative scenario · No results yet &nbsp; / &nbsp; <a href="research/ctm.svg" download>SVG ↓</a></span></figcaption>
+            </figure>
+            <div class="spread explanation">
+                <h3>Before combining memories</h3>
+                <div>
+                    <p>Counterfactual Trigger Memory (CTM) would try the same possible future event against two versions of the past. If losing a detail changes the decision, that detail may be worth keeping.</p>
+                    <p>The proposed study would compare CTM with simpler methods under the same resource limits. Whether it improves decisions remains an open question.</p>
+                </div>
+            </div>
+            <section class="directory" aria-labelledby="materials-title">
+                <div><h3 id="materials-title">Inside the study</h3><p class="aside">Protocol documents on GitHub</p></div>
+                <div class="entries">
+                    <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/scenario_matrix.md" target="_blank" rel="noopener noreferrer"><b>Test scenarios</b><span>Which events should change a later decision?</span><i aria-hidden="true">↗</i></a>
+                    <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/baseline_registry.md" target="_blank" rel="noopener noreferrer"><b>Memory systems</b><span>How do simpler approaches track trust?</span><i aria-hidden="true">↗</i></a>
+                    <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/resource_accounting.md" target="_blank" rel="noopener noreferrer"><b>Memory budget</b><span>How can storage and processing costs be compared fairly?</span><i aria-hidden="true">↗</i></a>
+                    <a href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/research/related_work_verification.md" target="_blank" rel="noopener noreferrer"><b>Related work</b><span>Where does CTM overlap with prior research?</span><i aria-hidden="true">↗</i></a>
+                </div>
+            </section>
         </section>
+        <footer class="colophon"><span>Independent research by Spandan Wagh</span><a href="#top">Back to top ↑</a></footer>
     </main>
 </body>
 </html>

@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Recognition · Zack’s gaze | Technical evaluation</title>
-<style>
+<style media="print">
 *{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#182d2c;font:17px/1.55 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
 main{max-width:1080px;margin:auto;padding:38px 5vw 48px}header{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:2px solid;padding-bottom:15px}
 header,small,figcaption,.kicker{font:600 12px/1.5 Consolas,monospace;letter-spacing:.07em;text-transform:uppercase}header span,.kicker,strong,figcaption b{color:#006b5a}
@@ -15,7 +15,7 @@ aside{background:#153f3b;color:#f3f3ea;padding:22px 26px;margin-top:24px;border-
 footer{margin-top:26px;font-size:13px;color:#49605b}
 @media(max-width:680px){main{padding:22px 4vw}.pair{grid-template-columns:1fr 1fr;gap:7px}.name{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}.name small{display:none}strong{font-size:22px;margin:0}td,th,thead{font-size:12px;padding:7px 3px}header,figcaption{font-size:10px}body{font-size:16px}}
 @media print{main{padding:0}body{font-size:10pt;background:white}h1{font-size:34pt}h2{font-size:22pt}.pair{margin:8px 0}p.lead{font-size:12pt}section{margin-top:12px;padding-top:10px}.pair,table,aside,li{break-inside:avoid}.timing{break-before:page}aside{background:white;color:inherit;border:1px solid;padding:12px}}
-</style><main>
+</style><link rel="stylesheet" href="../../research.css" media="screen"><link rel="stylesheet" href="../recognition.css" media="screen"><body class="research-edition"><main class="journal reader evaluation"><nav><a href="../recognition.html">← Back to the study</a><a href="paper.pdf">Technical report · PDF</a></nav>
 <header>Recognition &nbsp; / &nbsp; 04 <span>Technical evaluation &nbsp; · &nbsp; UE 5.8.1</span></header>
 <h1>When does Zack look away?</h1>
 <p class="lead">Zack looked back down 1.20 seconds earlier after a visitor hindered him than after a visitor helped him. The stored event shifted the same five-frame movement in time. Both eyes followed the programmed schedule in all three clips.</p>
@@ -44,4 +44,4 @@ footer{margin-top:26px;font-size:13px;color:#49605b}
 <p class="note">Python 3.11.9 on the local Windows computer, with 10 warm-ups and 101 timed batches per operation. Each cached result averages 1,000 calls. Other batches use one call. Generation uses the helped condition and excludes Unreal asset creation, rendering and playback.</p>
 <aside><b>What this establishes</b><p>In this prototype, a visitor’s stored event reliably controls when Zack looks away. Whether someone can infer that history or finds Zack more believable in AR or VR remains an open question. No participants or headset were involved.</p></aside>
 <p class="note">This evaluation covers the packaged controller, capture log and exported clips. It leaves live frame cost with the controller on and off, input-to-display latency, pupil changes and independent checks of the scene lighting unmeasured. The interactive Unreal editor scripts remain unverified. A first setup run ended during hair caching. The captures in this report come from the subsequent run with a separate writable cache. Unreal reported an access violation on shutdown after saving the takes.</p>
-<footer>Recognition &nbsp; / &nbsp; Zack · MetaHuman Creator, Epic Games &nbsp; / &nbsp; Synthetic histories · Engineering evaluation</footer></section></main></html>
+<footer>Recognition &nbsp; / &nbsp; Zack · MetaHuman Creator, Epic Games &nbsp; / &nbsp; Synthetic histories · Engineering evaluation</footer></section></main></body></html>
