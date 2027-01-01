@@ -5,18 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>NPC Memory and Virtual Characters | Varo Interactive</title>
-    <meta name="description" content="Explore Spandan Wagh’s work on NPC memory and attention, from Counterfactual Trigger Memory to procedural MetaHuman eye animation.">
+    <meta name="description" content="Explore Spandan Wagh’s BLACKWINTER study of NPC memory, the Recognition eye animation study and the Counterfactual Trigger Memory proposal.">
     <link rel="canonical" href="https://varointeractive.tech/research.html">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="NPC Memory and Virtual Characters | Varo Interactive">
-    <meta property="og:description" content="Explore Spandan Wagh’s work on NPC memory and attention, from Counterfactual Trigger Memory to procedural MetaHuman eye animation.">
+    <meta property="og:description" content="Explore Spandan Wagh’s BLACKWINTER study of NPC memory, the Recognition eye animation study and the Counterfactual Trigger Memory proposal.">
     <meta property="og:url" content="https://varointeractive.tech/research.html">
     <meta property="og:image" content="https://varointeractive.tech/thumbnail_main.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NPC Memory and Virtual Characters | Varo Interactive">
-    <meta name="twitter:description" content="Explore Spandan Wagh’s work on NPC memory and attention, from Counterfactual Trigger Memory to procedural MetaHuman eye animation.">
+    <meta name="twitter:description" content="Explore Spandan Wagh’s BLACKWINTER study of NPC memory, the Recognition eye animation study and the Counterfactual Trigger Memory proposal.">
     <meta name="twitter:image" content="https://varointeractive.tech/thumbnail_main.png">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -41,10 +41,39 @@
         <header class="mast">
             <h1>Research</h1>
             <nav aria-label="Research studies">
-                <a href="research/recognition.html"><i>01</i> Recognition <span aria-hidden="true">↗</span></a>
-                <a href="#memory"><i>02</i> Counterfactual Trigger Memory <span aria-hidden="true">↓</span></a>
+                <a href="#blackwinter"><i>01</i> BLACKWINTER <span aria-hidden="true">↓</span></a>
+                <a href="research/recognition.html"><i>02</i> Recognition <span aria-hidden="true">↗</span></a>
+                <a href="#memory"><i>03</i> Counterfactual Trigger Memory <span aria-hidden="true">↓</span></a>
             </nav>
         </header>
+
+        <section id="blackwinter" class="spread" aria-labelledby="blackwinter-title">
+            <div class="summary">
+                <p class="rubric"><i>01</i> BLACKWINTER · Exploratory manuscript</p>
+                <h2 id="blackwinter-title">Memory under pressure in <span>non-player</span> characters</h2>
+                <p>Can an NPC revise a decision when a witness withdraws a report? That depends on whether the character still remembers who said what.</p>
+                <p>Spandan Wagh tested which questions an NPC could still answer as memory limits tightened. In a separate test, adaptive retention and a simple relevance rule each got all four primary decisions right.</p>
+                <a class="ink" href="research/blackwinter.pdf">Read the manuscript (PDF) <span aria-hidden="true">↗</span></a>
+                <a class="quiet" href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/blackwinter/manuscript.pdf">View on GitHub <span aria-hidden="true">↗</span></a>
+                <p class="byline">January 2027 · 17 pages · Not peer reviewed</p>
+            </div>
+            <figure aria-labelledby="budget-caption">
+                <table>
+                    <caption id="budget-caption">Answers out of 1,360</caption>
+                    <thead>
+                        <tr><th scope="col">Memory limit</th><th scope="col">Packed provenance</th><th scope="col">Selective-eight</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Uncapped</th><td style="--count:1360">1,360</td><td style="--count:1020">1,020</td></tr>
+                        <tr><th scope="row">Moderate</th><td style="--count:880">880</td><td style="--count:1020">1,020</td></tr>
+                        <tr><th scope="row">Severe</th><td style="--count:410">410</td><td style="--count:520">520</td></tr>
+                    </tbody>
+                </table>
+                <figcaption><span>Packed provenance keeps the full history. Selective-eight keeps the latest eight observations and required source records. Both methods answered correctly whenever they could respond.</span>
+                    <a href="research/blackwinter.pdf#page=9">Figure 1 in the manuscript, p. 9 <span aria-hidden="true">↗</span></a>
+                </figcaption>
+            </figure>
+        </section>
 
         <section aria-labelledby="attention-title">
             <figure class="opening">
@@ -55,7 +84,7 @@
             </figure>
             <div class="spread">
                 <div>
-                    <p class="rubric"><i>01</i> Virtual humans · Engineering study</p>
+                    <p class="rubric"><i>02</i> Virtual humans · Engineering study</p>
                     <h2 id="attention-title">Recognition</h2>
                 </div>
                 <div class="summary">
@@ -70,13 +99,13 @@
         <section id="memory" aria-labelledby="memory-title">
             <div class="spread">
                 <div>
-                    <p class="rubric"><i>02</i> Game AI · Phase 1 · Experimental design</p>
+                    <p class="rubric"><i>03</i> Game AI · Phase 1 · Experimental design</p>
                     <h2 id="memory-title">Counterfactual<br>Trigger Memory</h2>
                 </div>
                 <div class="summary">
                     <h3>What should a game character remember?</h3>
                     <p>A witness accuses a player of stealing a key, then takes it back. If a character remembers only that it distrusts the player, how can it tell which part of that judgment to revise?</p>
-                    <a class="ink" href="research/ctm.pdf">Read the manuscript (PDF) <span>↗</span></a>
+                    <a class="ink" href="research/ctm.pdf">Read the proposal (PDF) <span>↗</span></a>
                     <a class="quiet" href="https://github.com/spandan-wagh/future-ar-vr-esports/blob/main/counterfactual-trigger-memory/phase1-research-spec.md" target="_blank" rel="noopener noreferrer">Read the research blueprint <span>↗</span></a>
                 </div>
             </div>

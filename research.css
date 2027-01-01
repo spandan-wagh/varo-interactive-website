@@ -210,3 +210,51 @@ body.research-edition {
     :where(.research-edition) .mast nav span { margin-left: auto; }
     :where(.research-edition) .pathway .routes { gap: 12px; }
 }
+
+/* BLACKWINTER, Research index only. */
+.catalogue #blackwinter {
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 12px;
+    align-items: center;
+}
+.catalogue #blackwinter-title { --size: clamp(36px, 3.8vw, 55px); }
+.catalogue #blackwinter-title span { white-space: nowrap; }
+.catalogue #blackwinter .byline { margin-top: 14px; }
+.catalogue #blackwinter table { width: 100%; border-collapse: collapse; table-layout: fixed; text-align: left; }
+.catalogue #blackwinter caption {
+    font: 400 clamp(25px, 2.1vw, 32px)/1.2 var(--serif);
+    text-align: left;
+    color: var(--ink);
+    margin-bottom: 24px;
+}
+.catalogue #blackwinter th { font: 400 15px/1.3 var(--sans); }
+.catalogue #blackwinter thead th { color: var(--muted); vertical-align: bottom; padding: 0 8px 12px 0; }
+.catalogue #blackwinter th:first-child { width: 24%; }
+.catalogue #blackwinter tr { border-bottom: 1px solid var(--line); }
+.catalogue #blackwinter td { padding: 12px 0 16px; font-size: 21px; color: var(--ink); }
+.catalogue #blackwinter td::after {
+    content: "";
+    display: block;
+    height: 6px;
+    margin-top: 5px;
+    background: currentColor;
+    width: calc(92% * var(--count) / 1360);
+}
+.catalogue #blackwinter td:last-child { color: var(--brass); }
+.catalogue #blackwinter figcaption { margin-top: 19px; }
+@media (max-width: 940px) {
+    .catalogue #blackwinter th { font-size: 14px; }
+    .catalogue #blackwinter-title { --size: 34px; }
+    .catalogue #blackwinter th:first-child { width: 28%; }
+}
+@media (max-width: 720px) {
+    .catalogue #blackwinter { gap: 38px; }
+    .catalogue #blackwinter-title { --size: clamp(34px, 9vw, 46px); }
+    .catalogue #blackwinter caption { margin-bottom: 18px; }
+}
+@media (max-width: 440px) {
+    .catalogue #blackwinter .rubric { font-size: 12px; }
+    .catalogue #blackwinter .quiet { margin-right: 0; }
+    .catalogue #blackwinter th { font-size: 13px; }
+    .catalogue #blackwinter td { font-size: 18px; }
+}
