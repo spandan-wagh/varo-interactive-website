@@ -303,3 +303,10 @@ body{
     .research-meta p{ grid-template-columns: 78px 1fr; }
     .materials{ padding-inline: 18px; }
 }
+
+@media (max-width: 560px){
+    .maintext{
+        font-family: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+        overflow-wrap: anywhere;
+    }
+}

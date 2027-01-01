@@ -301,3 +301,10 @@ body{
     .featured-card{ min-height: 220px; padding: 23px; }
     .featured-card h3{ font-size: 28px; }
 }
+
+@media (max-width: 560px){
+    .featured-card h3{
+        font-family: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+        overflow-wrap: anywhere;
+    }
+}
