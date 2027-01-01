@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recognition · Ada Looks Up | Varo Interactive</title>
+    <meta name="description" content="Watch a MetaHuman shift attention from reading to a viewer. A 5.3 second Unreal Engine eye animation by Spandan Wagh, with a slow blink and technical notes.">
+    <link rel="canonical" href="https://varointeractive.tech/research/recognition.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Recognition · Ada Looks Up | Varo Interactive">
+    <meta property="og:description" content="Watch a MetaHuman shift attention from reading to a viewer. A 5.3 second Unreal Engine eye animation by Spandan Wagh, with a slow blink and technical notes.">
+    <meta property="og:url" content="https://varointeractive.tech/research/recognition.html">
+    <meta property="og:image" content="https://varointeractive.tech/research/ada/media/glance.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Recognition · Ada Looks Up | Varo Interactive">
+    <meta name="twitter:description" content="Watch a MetaHuman shift attention from reading to a viewer. A 5.3 second Unreal Engine eye animation by Spandan Wagh, with a slow blink and technical notes.">
+    <meta name="twitter:image" content="https://varointeractive.tech/research/ada/media/glance.jpg">
+
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../site.css">
+    <link rel="stylesheet" href="recognition.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="site-brand" href="../index.html">VARO INTERACTIVE</a>
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="../projects.html">Projects</a>
+                <a href="../research.html" aria-current="location">Research</a>
+                <a href="../about.html">About</a>
+                <a href="../updates.html">Updates</a>
+                <a href="../contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="study">
+        <div class="intro">
+            <div>
+                <a class="label" href="../research.html">← All research</a>
+                <h1>Recognition</h1>
+                <p class="credit">Spandan Wagh &nbsp; / &nbsp; Unreal Engine 5.8.1 &nbsp; / &nbsp; Study 01</p>
+            </div>
+            <p class="lead">Ada looks up from a line of text, pauses, then finds her place again. Can her eyes alone tell you when she noticed you?</p>
+        </div>
+
+        <figure class="take">
+            <figcaption><h2>Ada looks up</h2><span class="label">5.3 s &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; Silent</span></figcaption>
+            <video id="take" controls muted playsinline loop preload="metadata" width="1344" height="616"
+                   poster="ada/media/glance.jpg" src="ada/media/gaze.mp4" aria-label="Ada reads, looks up and returns to the line">
+                <a href="ada/media/gaze.mp4">Download the full take</a>
+            </video>
+            <div id="moments" hidden>
+                <button type="button" data-frame="0"><span>00.00</span> Reading</button>
+                <button type="button" data-frame="78"><span>01.30</span> Look up</button>
+                <button type="button" data-frame="193"><span>03.22</span> Return</button>
+                <button type="button" data-frame="233"><span>03.88</span> Blink</button>
+            </div>
+        </figure>
+
+        <section class="pair">
+            <div>
+                <p class="label">Eyelids &nbsp; / &nbsp; Frames 233–249</p>
+                <h2>Watch the upper lid</h2>
+                <p>When Ada looks back down, her upper lids follow the irises. The blink comes later, as she moves to the start of another line.</p>
+                <p>The closing motion takes about 83 milliseconds. Reopening takes about 160. Those timings are animation choices, guided by <a href="https://pubmed.ncbi.nlm.nih.gov/1748560/">research on upper lid movement</a>.</p>
+            </div>
+            <figure>
+                <video controls muted playsinline loop preload="none" width="1344" height="616"
+                       poster="ada/media/closed.jpg" src="ada/media/blink.mp4" aria-label="A blink at quarter speed">
+                    <a href="ada/media/blink.mp4">Download the slowed blink</a>
+                </video>
+                <figcaption class="label">Blink detail &nbsp; / &nbsp; ¼ speed</figcaption>
+            </figure>
+        </section>
+
+        <section class="pair">
+            <div>
+                <p class="label">Method</p>
+                <h2>Two eyes, one target</h2>
+                <p>Each eye turns from its own position toward the same point. The script moves that point between an imagined page 54 cm ahead and a viewer 85 cm away. Short, quick shifts between targets are called saccades.</p>
+                <p>The MetaHuman facial rig moves the lids with the eyes. Separate curves control the blink. The head, camera and lighting stay fixed throughout the take.</p>
+            </div>
+            <div>
+                <p class="label">Next question &nbsp; / &nbsp; AR and VR</p>
+                <h2>Who is she looking at?</h2>
+                <p>The held glance can still feel stiff. A future headset demo could compare two versions as the visitor steps sideways. One would look at a fixed point. The other would aim at the visitor’s position when the glance begins.</p>
+                <p>This first take uses scripted targets. It leaves open whether people feel noticed, or whether the character seems more believable in a headset.</p>
+            </div>
+        </section>
+
+        <section class="resources">
+            <h2>Study materials</h2>
+            <div class="links">
+                <a href="https://github.com/spandan-wagh/varo-interactive-website/blob/main/research/ada/Technical-note.md">Read the technical note ↗</a>
+                <a href="https://github.com/spandan-wagh/varo-interactive-website/tree/main/research/ada">Unreal scripts and setup ↗</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/36763349/">Blinking during reading ↗</a>
+                <a href="ada/media/gaze.mp4" download>Full take ↓</a>
+                <a href="ada/media/blink.mp4" download>Slow blink ↓</a>
+            </div>
+            <p class="credit">Epic Games’ MetaHuman Ada preset and facial rig. OpenAI Codex assisted with implementation, rendering and documentation.</p>
+        </section>
+    </main>
+    <script>
+        const take = document.getElementById('take');
+        const moments = document.getElementById('moments');
+        const buttons = Array.from(moments.querySelectorAll('button'));
+        for (const button of buttons) {
+            button.addEventListener('click', () => {
+                take.currentTime = Number(button.dataset.frame) / 60;
+                take.play().catch(() => take.focus());
+            });
+        }
+        function markMoment() {
+            const frame = Math.floor(take.currentTime * 60);
+            buttons.forEach((button, i) => {
+                const current = frame >= Number(button.dataset.frame)
+                    && (!buttons[i + 1] || frame < Number(buttons[i + 1].dataset.frame));
+                button.setAttribute('aria-current', current ? 'true' : 'false');
+            });
+        }
+        take.addEventListener('timeupdate', markMoment);
+        take.addEventListener('seeked', markMoment);
+        markMoment();
+        moments.hidden = false;
+        const videos = document.querySelectorAll('video');
+        for (const video of videos) {
+            video.addEventListener('play', () => {
+                for (const other of videos) if (other !== video) other.pause();
+            });
+        }
+    </script>
+</body>
+</html>

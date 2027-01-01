@@ -235,6 +235,30 @@ body{
     font-weight: 500;
 }
 
+.featured-recognition{
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.featured-recognition img{
+    width: 48%;
+    height: auto;
+}
+
+.featured-recognition .featured-link{ display: block; }
+
+.featured-card:focus-visible{
+    outline-color: #184e7a;
+}
+
+@media (max-width: 820px){
+    .featured-recognition{ flex-direction: column-reverse; align-items: stretch; }
+    .featured-recognition img{ width: 100%; }
+}
+
 @media (max-width: 820px){
     .mainbody{
         min-height: 82svh;
